@@ -1,3 +1,6 @@
+# The site's title
+title = "Notas"
+
 # The URL the site will be built for
 base_url = "http://localhost"
 
