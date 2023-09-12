@@ -27,3 +27,9 @@ Set the theme name in global `config.toml` in first section vars
 # The site theme to use.
 theme = "zola_easydocs_theme"
 ```
+
+## Clone the repo with the theme (submodule)
+
+```
+git clone --recursive git@gitlab.com:Graywolf9/notes.git
+```
