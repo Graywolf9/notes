@@ -1,15 +1,19 @@
-* Website (with zola)
+---
+title: "Website"
+---
 
-** Install zola (getzola.org)
+# Website (with zola)
 
-** Create site
+## Install zola (getzola.org)
+
+## Create site
 
 ```
 zola init nombre
 cd nombre
 ```
 
-** Get theme
+## Get theme
 
 Search theme you can look at: https://www.getzola.org/themes/
 
