@@ -11,3 +11,12 @@ Atajo de teclas `C-c C-v t`
 echo "Hola mundo"
 #+END_SRC
 ```
+### Cheatsheet
+
+`C-x` == <kbd>Ctrl<kbd> + <kbd>x</kbd>
+
+`C-x C-s`: Save
+
+`C-x C-c`: Close
+
+`C-x C-f`: Find file
