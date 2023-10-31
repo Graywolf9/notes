@@ -48,6 +48,27 @@ wget -qO - http://example.com/script.sh | bash
 
 ## Disable kworker on Fedora
 
+Missing how to identify the kworker
+
 ```
-echo "disable" > /sys/firmware/acpi/interrumpts/gpe06
+echo "disable" > /sys/firmware/acpi/interrupts/gpe06
+```
+
+## symbolic links on exfat (?)
+
+make an img to format in ext4, mount into your desired folder and then you can
+
+```bash
+dd if=/dev/null of=example.img bs=1M seek=10240
+mkfs.ext4 -F example.img
+mkdir /mnt/example
+mount -t ext4 -o loop example.img /mnt/example
+sudo chown $USER: /mnt/example
+```
+
+Posible opción para cambiar tamaño (no tested)
+
+```bash
+resize2fs <image_name> <size><K/M/G>
+resize2fs /dev/loopX <size><K/M/G>
 ```

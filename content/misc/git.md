@@ -23,3 +23,9 @@ git show --pretty="" --name-only bd61ad98
 ```
 git reset --hard HEAD && git clean -fd
 ```
+
+## show modified and new files
+
+```bash
+git ls-files -mo
+```
