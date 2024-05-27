@@ -20,3 +20,11 @@ echo "Hola mundo"
 `C-x C-c`: Close
 
 `C-x C-f`: Find file
+
+### Edit dirs (Bulk renaming)
+
+`C-x C-q`: Make dired buffer writeable
+`Esc`: Using evil mode to enter into normal mode
+`:`: To enter your replace command
+    :%s/target/text/g
+`C-c C-c`: Write changes
