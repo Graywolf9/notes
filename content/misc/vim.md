@@ -14,3 +14,9 @@ title: "Vim"
 ```
 :!mkdir -p %:h
 ```
+
+### Change to current file directory
+
+```
+:cd %:p:h
+```
