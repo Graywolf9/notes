@@ -20,3 +20,10 @@ title: "Vim"
 ```
 :cd %:p:h
 ```
+
+### Set file format and file encoding
+
+```
+:set fileformat=unix
+:set fileencoding=utf-8
+```
